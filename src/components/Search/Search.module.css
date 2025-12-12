@@ -1,0 +1,43 @@
+.containerPrincipal{
+  display: flex;
+  margin-top: -1.68rem; 
+}
+
+.containerSearch {
+  display: flex;
+  width: 51%;               
+  height: 3.4rem;               
+  margin: auto;
+}
+
+.containerSearch input {
+    width: 86.5%;
+    height: 3.4rem;
+    margin-right: 0.5rem;
+    border-radius: 0.5rem;
+    background: var(--gray-600);
+    border: 1px solid var(--gray-700);
+    padding-left: 1rem;
+    color: var(--gray-100);
+    font-family: 'Inter', sans-serif;
+    font-size: 0.875rem;  
+}
+
+.containerSearch button {
+    width: 12%;
+    height: 3.4rem;
+    background: var(--blue-dark);
+    color: var(--gray-100);
+    border-radius: 0.5rem;
+    border: 1px solid var(--gray-700);
+    font-family: 'Inter', sans-serif;
+    font-size: 0.875rem; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8.5%;    
+}
+
+.containerSearch button:hover {
+  cursor: pointer;
+}

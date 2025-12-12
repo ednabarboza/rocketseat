@@ -1,0 +1,58 @@
+.container {
+    width: 51%;
+    margin: 0 auto;
+    margin-top: 4rem;
+}
+
+.containerHeader {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    font-family: 'Inter', sans-serif;
+}
+
+.containerHeader div{
+    display: flex;
+    gap: 0.5rem;
+}
+
+.containerHeader div p {
+    color: var(--blue);
+    font-size: 0.875rem;
+}
+
+.containerHeader div span{
+    background: var(--gray-400);
+    border-radius: 999px;
+    color: var(--gray-200);
+    width: 1.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.75rem;
+}
+
+.containerHeader div {
+    display: flex;
+}
+
+.containerMain {
+    display: flex;
+    flex-direction: column;
+    align-items: center;   
+}
+
+.containerMain img {
+    padding-bottom: 1rem;
+}
+
+.containerMain div p{
+    color: var(--gray-300);
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    line-height: 140%;
+}
+
+.containerMain div > p:first-of-type {
+    font-weight: bold;
+}
